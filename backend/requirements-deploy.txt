@@ -1,0 +1,9 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+SQLAlchemy==2.0.31
+psycopg2-binary==2.9.9
+pydantic-settings==2.5.2      # for BaseSettings with env loading
+cryptography==42.0.8          # for Fernet encryption
+PyJWT==2.9.0                  # for JSON Web Tokens
+passlib[bcrypt]==1.7.4         # for password hashing
+alembic==1.13.2
